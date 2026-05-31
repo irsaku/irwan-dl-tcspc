@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite our paper."
+title: "irwan-dl-tcspc: ML/DL for TCSPC carrier dynamics fitting"
+authors:
+  - family-names: Kurniawan
+    given-names: Irwan Saleh
+    affiliation: Chung Yuan Christian University
+references:
+  - type: article
+    title: "Nondestructive detection and identification of electrically active threading dislocations in n+-SiC substrates"
+    journal: "Nanoscale Advances"
+    volume: 8
+    year: 2026
+    doi: "10.1039/D5NA00970G"
